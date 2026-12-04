@@ -437,5 +437,460 @@
 
     @media (max-width: 720px) {
       body { padding-bottom: 76px; }
+      nav, .entete-bouton { display: none; }    /* ---------- Sections ---------- */
+    section { padding: 88px 0; }
+    .entete-section { margin-bottom: 40px; }
+
+    /* Problèmes */
+    .problemes { background: var(--blanc); }
+    .liste-problemes {
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(2, 1fr);
+      border-top: 1px solid var(--ligne);
+    }
+    .liste-problemes li { border-bottom: 1px solid var(--ligne); }
+    .liste-problemes li:nth-child(odd) { border-right: 1px solid var(--ligne); }
+    .liste-problemes a {
+      display: flex; align-items: center; justify-content: space-between; gap: 16px;
+      padding: 22px 24px; text-decoration: none;
+      transition: background-color .2s;
+    }
+    .liste-problemes a:hover { background: var(--glacier); }
+    .liste-problemes .symptome { font-weight: 700; font-size: 1.1rem; color: var(--nuit); }
+    .liste-problemes .action {
+      flex: none; font-size: .9rem; font-weight: 600; color: var(--bleu);
+      white-space: nowrap;
+    }
+    .note-conseil {
+      margin-top: 28px; color: var(--gris); max-width: 70ch;
+      padding-left: 18px; border-left: 4px solid var(--soleil);
+    }
+
+    /* Services */
+    .services-liste { display: grid; gap: 18px; }
+    .service {
+      display: grid;
+      grid-template-columns: 220px 1fr auto;
+      gap: 28px; align-items: start;
+      background: var(--blanc);
+      border-radius: 18px;
+      padding: 30px 32px;
+    }
+    .service h3 {
+      font-stretch: 115%; font-weight: 800; font-size: 1.45rem; color: var(--nuit);
+    }
+    .service p { margin: 0; color: var(--gris); }
+    .service ul { margin: 10px 0 0; padding-left: 20px; color: var(--encre); }
+    .service ul li { margin: 3px 0; }
+    .service .bouton { padding: 11px 18px; font-size: .92rem; }
+
+    /* Réalisations */
+    .realisations { background: var(--blanc); }
+    .galerie {
+      display: grid;
+      grid-template-columns: repeat(4, 1fr);
+      grid-auto-rows: 170px;
+      grid-auto-flow: dense;
+      gap: 14px;
+    }
+    .photo { margin: 0; position: relative; overflow: hidden; border-radius: 14px; background: var(--glacier); cursor: zoom-in; }
+    .photo.haute { grid-row: span 2; }
+    .photo.large { grid-column: span 2; grid-row: span 2; }
+    .photo img { width: 100%; height: 100%; object-fit: cover; transition: transform .4s; }
+    .photo:hover img { transform: scale(1.04); }
+    .photo figcaption {
+      position: absolute; left: 0; right: 0; bottom: 0;
+      padding: 28px 14px 12px; font-size: .9rem; font-weight: 600; color: var(--blanc);
+      background: linear-gradient(transparent, rgba(10,37,64,.85));
+    }
+    .visionneuse {
+      border: 0; padding: 0; background: transparent; max-width: min(1100px, 94vw); max-height: 94vh;
+      color: var(--blanc);
+    }
+    .visionneuse::backdrop { background: rgba(6,20,36,.92); }
+    .visionneuse img { max-width: 100%; max-height: 82vh; margin: auto; border-radius: 12px; }
+    .visionneuse p { text-align: center; margin: 12px 0 0; }
+    .visionneuse-fermer {
+      position: fixed; top: 14px; right: 14px; width: 48px; height: 48px; border-radius: 50%;
+      border: 0; font-size: 2rem; line-height: 1; cursor: pointer;
+      background: var(--blanc); color: var(--nuit);
+    }
+
+    /* Déroulement */
+    .deroulement { background: var(--nuit); color: var(--blanc); }
+    .deroulement h2 { color: var(--blanc); }
+    .deroulement .intro { color: #c7dcec; }
+    .etapes {
+      list-style: none; margin: 0; padding: 0;
+      display: grid; grid-template-columns: repeat(4, 1fr); gap: 28px;
+      counter-reset: etape;
+    }
+    .etapes li { counter-increment: etape; border-top: 2px solid rgba(154,220,245,.35); padding-top: 18px; }
+    .etapes li::before {
+      content: counter(etape);
+      display: block; font-stretch: 75%; font-weight: 700; font-size: 2.4rem;
+      line-height: 1; color: var(--givre); margin-bottom: 10px;
+    }
+    .etapes h3 { font-size: 1.15rem; margin-bottom: 6px; }
+    .etapes p { margin: 0; color: #c7dcec; font-size: .98rem; }
+
+    /* Formulaire de demande */
+    .demande-grille { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+    .formulaire {
+      background: var(--blanc); border-radius: 22px; padding: 32px;
+      display: grid; grid-template-columns: 1fr 1fr; gap: 18px 20px;
+    }
+    .champ { display: grid; gap: 6px; }
+    .champ.large { grid-column: 1 / -1; }
+    label, legend { font-weight: 700; font-size: .95rem; color: var(--nuit); }
+    .facultatif { font-weight: 400; color: var(--gris); }
+    input, select, textarea {
+      font: inherit; font-size: 1rem; color: var(--encre);
+      padding: 12px 14px; border: 1.5px solid #bcd5e4; border-radius: 12px;
+      background: #fbfdfe; width: 100%;
+    }
+    input:focus, select:focus, textarea:focus { border-color: var(--bleu); outline: none; box-shadow: 0 0 0 3px rgba(21,101,192,.18); }
+    textarea { min-height: 110px; resize: vertical; }
+    fieldset { border: 0; margin: 0; padding: 0; }
+    .choix { display: flex; flex-wrap: wrap; gap: 8px; margin-top: 6px; }
+    .choix label {
+      font-weight: 600; display: inline-flex; align-items: center; gap: 8px;
+      padding: 9px 14px; border: 1.5px solid #bcd5e4; border-radius: 999px; cursor: pointer;
+    }
+    .choix input { width: auto; accent-color: var(--bleu); }
+    .choix label:has(input:checked) { border-color: var(--bleu); background: #e3f0fb; }
+    .erreur { grid-column: 1 / -1; margin: 0; color: #b3261e; font-weight: 600; min-height: 1.6em; }
+    .formulaire .boutons { grid-column: 1 / -1; }
+
+    /* Calculateur */
+    .calcul { background: var(--glacier); }
+    .calcul-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+    .calcul-form { display: grid; gap: 18px; margin-top: 28px; }
+    .calcul-dims { display: grid; grid-template-columns: 1fr 1fr; gap: 16px; }
+    .case { display: flex; align-items: center; gap: 10px; font-weight: 600; cursor: pointer; }
+    .case input { width: 20px; height: 20px; accent-color: var(--bleu); }
+    .resultat { background: var(--nuit); color: var(--blanc); border-radius: 22px; padding: 32px; }
+    .resultat-titre { margin: 0; color: #c7dcec; font-weight: 600; }
+    .resultat-valeur { margin: 4px 0 0; line-height: 1; }
+    .resultat-valeur #res-btu {
+      font-stretch: 75%; font-weight: 800; font-size: clamp(3.4rem, 9vw, 5rem);
+      color: var(--givre); font-variant-numeric: tabular-nums;
+    }
+    .resultat-valeur .unite { font-size: 1.4rem; font-weight: 700; }
+    .resultat-cv { margin: 8px 0 0; font-size: 1.15rem; font-weight: 700; color: var(--soleil); }
+    .formule {
+      margin: 24px 0; padding: 18px 20px; border-radius: 14px;
+      background: rgba(255,255,255,.06); font-size: .95rem; color: #d7e7f3;
+    }
+    .formule p { margin: 0; }
+    .formule ul { margin: 8px 0 12px; padding-left: 18px; }
+    .formule li { margin: 2px 0; }
+    .formule .application { font-variant-numeric: tabular-nums; color: var(--blanc); font-weight: 600; }
+    .formule .arrondi { margin-top: 4px; }
+    .resultat .bouton { width: 100%; justify-content: center; }
+
+    /* Questions fréquentes */
+    .faq { background: var(--blanc); }
+    .faq-grille { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
+    .faq-liste { border-top: 1px solid var(--ligne); }
+    .faq details { border-bottom: 1px solid var(--ligne); }
+    .faq summary {
+      cursor: pointer; list-style: none; padding: 20px 40px 20px 0; position: relative;
+      font-weight: 700; font-size: 1.08rem; color: var(--nuit);
+    }
+    .faq summary::-webkit-details-marker { display: none; }
+    .faq summary::after {
+      content: "+"; position: absolute; right: 4px; top: 50%; transform: translateY(-50%);
+      font-size: 1.6rem; font-weight: 400; color: var(--bleu); transition: transform .2s;
+    }
+    .faq details[open] summary::after { transform: translateY(-50%) rotate(45deg); }
+    .faq details p { margin: 0 0 20px; color: var(--gris); max-width: 62ch; }
+    .faq details a { color: var(--bleu); font-weight: 600; }
+
+    /* Partage */
+    .partage { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.14); }
+    .partage p { margin: 0 0 12px; font-size: .95rem; }
+    .bouton-partage { width: 100%; justify-content: center; background: var(--blanc); color: var(--nuit); }
+    .bouton-partage:hover { background: var(--givre); }
+    .footer-liens { display: flex; gap: 24px; align-items: center; }
+    .lien-partage { background: none; border: 0; padding: 0; font: inherit; color: #cfe3f2; text-decoration: underline; cursor: pointer; }
+
+    /* À propos */
+    .apropos { background: var(--blanc); }
+    .apropos-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
+    .valeurs { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
+    .valeurs h3 { font-size: 1.15rem; color: var(--nuit); margin-bottom: 4px; }
+    .valeurs p { margin: 0; color: var(--gris); }
+
+    /* Contact */
+    .contact { background: var(--glacier); }
+    .contact-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
+    .coordonnees { display: grid; gap: 22px; margin: 0; }
+    .coordonnees dt { font-weight: 700; color: var(--nuit); }
+    .coordonnees dd { margin: 2px 0 0; color: var(--gris); }
+    .coordonnees a { color: var(--bleu); font-weight: 600; }
+    .horaires { border-collapse: collapse; width: 100%; max-width: 360px; }
+    .horaires td { padding: 4px 0; }
+    .horaires td:last-child { text-align: right; font-variant-numeric: tabular-nums; }
+    .carte-contact {
+      background: var(--nuit); color: var(--blanc);
+      border-radius: 22px; padding: 34px;
+    }
+    .carte-contact h3 { font-stretch: 115%; font-size: 1.5rem; margin-bottom: 10px; }
+    .carte-contact p { color: #c7dcec; margin: 0 0 24px; }
+    .carte-contact .boutons { flex-direction: column; align-items: stretch; }
+    .carte-contact .bouton { justify-content: center; }
+
+    footer {
+      background: var(--nuit); color: #9fb8cb;
+      padding: 28px 0; font-size: .92rem;
+    }
+    footer .conteneur { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
+    footer a { color: #cfe3f2; }
+
+    /* Barre de contact fixe (mobile) */
+    .barre-mobile { display: none; }
+
+    /* ---------- Mobile ---------- */
+    @media (max-width: 900px) {
+      .hero-grille, .demande-grille, .apropos-grille, .contact-grille { grid-template-columns: 1fr; gap: 40px; }
+      .clim-scene { max-width: 460px; }
+      .service { grid-template-columns: 1fr; gap: 12px; }
+      .etapes { grid-template-columns: repeat(2, 1fr); }
+      .galerie { grid-template-columns: repeat(2, 1fr); grid-auto-rows: 150px; }
+      .calcul-grille, .faq-grille { grid-template-columns: 1fr; gap: 32px; }
+    }
+
+    @media (max-width: 720px) {
+      body { padding-bottom: 76px; }
       nav, .entete-bouton { display: none; }
+
+      .hero { padding: 48px 0 64px; }
+      section { padding: 64px 0; }
+      .hero .boutons .bouton { flex: 1 1 100%; justify-content: center; }
+      .liste-problemes { grid-template-columns: 1fr; }
+      .liste-problemes li:nth-child(odd) { border-right: 0; }
+      .liste-problemes a { padding: 18px 4px; }
+      .etapes { grid-template-columns: 1fr; }
+      .formulaire { grid-template-columns: 1fr; padding: 22px; }
+      .service { padding: 24px; }
+      .calcul-dims { grid-template-columns: 1fr 1fr; }
+      .barre-mobile {
+        display: grid; grid-template-columns: 1.3fr 1fr 1fr; gap: 8px;
+        position: fixed; left: 0; right: 0; bottom: 0; z-index: 30;
+        padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
+        background: var(--nuit); border-top: 1px solid rgba(255,255,255,.12);
+      }
+      .barre-mobile .bouton { justify-content: center; padding: 12px 8px; font-size: .9rem; gap: 7px; }
+      .barre-mobile .bouton svg { width: 18px; height: 18px; }
+      .galerie { grid-auto-rows: 130px; }
+      .photo.large { grid-column: span 2; }
+    }
+    @media (max-width: 380px) {
+      .conteneur { width: min(100% - 24px, 1120px); }
+      .calcul-dims { grid-template-columns: 1fr; }
+      .barre-mobile { grid-template-columns: 1.2fr 1fr 1fr; gap: 5px; padding-inline: 7px; }
+      .barre-mobile .bouton { font-size: .8rem; padding-inline: 5px; }
+    }
+    @media (prefers-reduced-motion: reduce) {
+      html { scroll-behavior: auto; }
+      .souffle span { animation: none; opacity: .6; transform: translateY(20px); }
+      * { transition: none !important; }
+    }</head>
+<body>
+  <svg width="0" height="0" style="position:absolute" aria-hidden="true">
+    <symbol id="i-bulle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path fill="currentColor" d="M9.2 8.3c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.3.6 1.4 1.9 2.7 2.4.2.1.4 0 .5-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4 0 .5-.1 1.3-.9 1.7-.7.4-1.9.5-3.6-.3-2.2-1-3.6-3.2-3.8-3.6-.3-.5-.9-1.6-.1-3.1Z"/></symbol>
+    <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 14.5V18a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
+    <symbol id="i-flocon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4 10.5l3.5-.3L6 7M18 7l-1.5 3.2 3.5.3M4 13.5l3.5.3L6 17M18 17l-1.5-3.2 3.5-.3"/></g></symbol>
+  </svg>
+
+  <header>
+    <div class="conteneur navigation">
+      <a class="logo" href="#accueil" aria-label="Élite Froid, accueil"><svg aria-hidden="true"><use href="#i-flocon"/></svg>ÉLITE FROID</a>
+      <nav aria-label="Navigation principale">
+        <a href="#services">Services</a><a href="#realisations">Réalisations</a><a href="#deroulement">Étapes</a><a href="#calcul">Calculateur</a><a href="#contact">Contact</a>
+      </nav>
+      <a class="bouton bouton-whatsapp entete-bouton" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer"><svg aria-hidden="true"><use href="#i-bulle"/></svg>WhatsApp</a>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero" id="accueil">
+      <div class="conteneur hero-grille">
+        <div>
+          <p class="intro" style="margin:0 0 14px">CLIMATISATION GÉNÉRALE À KINSHASA</p>
+          <h1>Retrouvez le confort, même quand il fait chaud.</h1>
+          <p class="intro">Élite Froid vous accompagne pour l’installation, l’entretien et le dépannage de vos systèmes de climatisation, à la maison comme au travail.</p>
+          <div class="boutons">
+            <a class="bouton bouton-whatsapp" href="https://wa.me/243987554402?text=Bonjour%20%C3%89lite%20Froid%2C%20je%20souhaite%20un%20renseignement." target="_blank" rel="noopener noreferrer"><svg><use href="#i-bulle"/></svg>Écrire sur WhatsApp</a>
+            <a class="bouton bouton-appel" href="tel:+243987554402"><svg><use href="#i-tel"/></svg>Appeler</a>
+          </div>
+          <p class="statut">Interventions sur demande à Kinshasa</p>
+        </div>
+        <div class="clim-scene" aria-label="Illustration d'un climatiseur en fonctionnement">
+          <div class="clim"><span class="clim-marque">ÉLITE FROID</span><div class="ecran"><div class="ecran-temp">18°</div><div class="ecran-mode">MODE FRAÎCHEUR</div></div></div>
+          <div class="souffle" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span></div>
+          <div class="dehors"><strong>−</strong> Une fraîcheur bien maîtrisée</div>
+        </div>
+      </div>
+    </section>
+
+    <section class="problemes" id="besoins">
+      <div class="conteneur">
+        <div class="entete-section"><h2>Votre climatiseur présente un problème ?</h2><p class="intro">Un appareil qui refroidit mal ou qui fait un bruit inhabituel mérite un contrôle. Décrivez-nous le problème.</p></div>
+        <ul class="liste-problemes">
+          <li><a href="https://wa.me/243987554402?text=Mon%20climatiseur%20ne%20refroidit%20plus." target="_blank" rel="noopener noreferrer"><span class="symptome">Le climatiseur ne refroidit plus</span><span class="action">Demander un diagnostic →</span></a></li>
+          <li><a href="https://wa.me/243987554402?text=Mon%20climatiseur%20coule%20de%20l'eau." target="_blank" rel="noopener noreferrer"><span class="symptome">L’appareil coule de l’eau</span><span class="action">Demander un contrôle →</span></a></li>
+          <li><a href="https://wa.me/243987554402?text=Mon%20climatiseur%20fait%20un%20bruit%20anormal." target="_blank" rel="noopener noreferrer"><span class="symptome">Un bruit ou une odeur anormale</span><span class="action">Nous contacter →</span></a></li>
+          <li><a href="https://wa.me/243987554402?text=Je%20souhaite%20faire%20entretenir%20mon%20climatiseur." target="_blank" rel="noopener noreferrer"><span class="symptome">Un entretien est nécessaire</span><span class="action">Prendre contact →</span></a></li>
+        </ul>
+        <p class="note-conseil">Évitez d’ouvrir l’appareil ou de manipuler le circuit frigorifique vous-même. Un diagnostic adapté permet de déterminer la bonne intervention.</p>
+      </div>
+    </section>
+
+    <section id="services">
+      <div class="conteneur">
+        <div class="entete-section"><h2>Nos services</h2><p class="intro">Des prestations pour préserver les performances de vos équipements et votre confort au quotidien.</p></div>
+        <div class="services-liste">
+          <article class="service"><h3>Installation</h3><div><p>Pose et mise en service de systèmes de climatisation selon les caractéristiques du local et de l’équipement.</p><ul><li>Étude de l’emplacement</li><li>Montage et raccordements</li><li>Vérifications avant mise en service</li></ul></div><a class="bouton bouton-contour" href="https://wa.me/243987554402?text=Bonjour%2C%20je%20souhaite%20un%20devis%20pour%20une%20installation." target="_blank" rel="noopener noreferrer">Demander un devis</a></article>
+          <article class="service"><h3>Entretien</h3><div><p>Nettoyage et contrôle des éléments accessibles pour aider votre climatiseur à fonctionner correctement.</p><ul><li>Nettoyage des filtres et unités</li><li>Contrôle visuel des évacuations</li><li>Vérification du fonctionnement</li></ul></div><a class="bouton bouton-contour" href="https://wa.me/243987554402?text=Bonjour%2C%20je%20souhaite%20un%20entretien%20de%20climatiseur." target="_blank" rel="noopener noreferrer">Demander un entretien</a></article>
+          <article class="service"><h3>Dépannage</h3><div><p>Recherche de panne et intervention selon les symptômes constatés et l’état de l’installation.</p><ul><li>Diagnostic de fonctionnement</li><li>Contrôle des composants</li><li>Explication de l’intervention à prévoir</li></ul></div><a class="bouton bouton-contour" href="https://wa.me/243987554402?text=Bonjour%2C%20j'ai%20besoin%20d'un%20d%C3%A9pannage%20de%20climatiseur." target="_blank" rel="noopener noreferrer">Demander un dépannage</a></article>
+        </div>
+      </div>
+    </section>
+
+    <section class="realisations" id="realisations">
+      <div class="conteneur"><div class="entete-section"><h2>Quelques réalisations</h2><p class="intro">Un aperçu en images des équipements et installations présentés dans notre galerie.</p></div>
+        <div class="galerie">
+          <figure class="photo large"><img src="realisation-01.jpg" alt="Réalisation de climatisation Élite Froid" loading="lazy"><figcaption>Installation de climatisation</figcaption></figure>
+          <figure class="photo"><img src="realisation-02.jpg" alt="Équipement de climatisation" loading="lazy"><figcaption>Équipement</figcaption></figure>
+          <figure class="photo haute"><img src="realisation-03.jpg" alt="Travaux de climatisation" loading="lazy"><figcaption>Intervention technique</figcaption></figure>
+          <figure class="photo"><img src="realisation-04.jpg" alt="Unité de climatisation installée" loading="lazy"><figcaption>Installation</figcaption></figure>
+          <figure class="photo"><img src="realisation-05.jpg" alt="Détail d'une installation frigorifique" loading="lazy"><figcaption>Détail technique</figcaption></figure>
+          <figure class="photo"><img src="realisation-06.jpg" alt="Équipement frigorifique" loading="lazy"><figcaption>Équipement frigorifique</figcaption></figure>
+          <figure class="photo large"><img src="realisation-07.jpg" alt="Réalisation technique de climatisation" loading="lazy"><figcaption>Travaux réalisés</figcaption></figure>
+          <figure class="photo"><img src="realisation-08.jpg" alt="Installation de climatiseur" loading="lazy"><figcaption>Climatisation</figcaption></figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="deroulement" id="deroulement">
+      <div class="conteneur"><div class="entete-section"><h2>Comment ça marche ?</h2><p class="intro">Une démarche simple, de votre premier message jusqu’au contrôle final.</p></div>
+        <ol class="etapes">
+          <li><h3>Vous nous contactez</h3><p>Expliquez votre besoin par WhatsApp ou par téléphone.</p></li>
+          <li><h3>Nous échangeons</h3><p>Nous recueillons les informations utiles sur votre appareil ou votre local.</p></li>
+          <li><h3>Nous intervenons</h3><p>Une intervention est organisée selon le besoin et les modalités convenues.</p></li>
+          <li><h3>Nous vérifions</h3><p>Le fonctionnement est contrôlé après les travaux effectués.</p></li>
+        </ol>
+      </div>
+    </section>
+
+    <section class="calcul" id="calcul">
+      <div class="conteneur calcul-grille">
+        <div><h2>Quelle puissance de climatisation choisir ?</h2><p class="intro">Estimez une capacité indicative à partir de la surface de votre pièce. Le résultat ne remplace pas une étude thermique sur place.</p>
+          <form class="calcul-form" id="calcul-form">
+            <div class="calcul-dims"><div class="champ"><label for="longueur">Longueur (m)</label><input id="longueur" type="number" min="1" max="30" step="0.1" value="4" required></div><div class="champ"><label for="largeur">Largeur (m)</label><input id="largeur" type="number" min="1" max="30" step="0.1" value="4" required></div></div>
+            <div class="champ"><label for="exposition">Exposition de la pièce</label><select id="exposition"><option value="1">Normale / peu ensoleillée</option><option value="1.1">Très ensoleillée</option></select></div>
+            <label class="case"><input id="personnes" type="checkbox"> Plusieurs personnes ou appareils dégageant de la chaleur</label>
+            <label class="case"><input id="isolation" type="checkbox"> Isolation faible ou plafond très haut</label>
+          </form>
+        </div>
+        <div class="resultat" aria-live="polite"><p class="resultat-titre">Capacité indicative estimée</p><p class="resultat-valeur"><strong id="res-btu">9 000</strong> <span class="unite">BTU/h</span></p><p class="resultat-cv" id="res-cv">Environ 1 CV (indicatif)</p>
+          <div class="formule"><p><strong>Comment lire ce résultat ?</strong></p><ul><li>La surface et l’exposition influencent le besoin frigorifique.</li><li>Le nombre d’occupants, les appareils et l’isolation comptent également.</li></ul><p class="application" id="res-surface">Surface calculée : 16 m²</p><p class="arrondi">Choisissez toujours un appareil selon une évaluation complète du local.</p></div>
+          <a class="bouton bouton-whatsapp" id="devis-calcul" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Demander conseil à Élite Froid</a>
+        </div>
+      </div>
+    </section>
+
+    <section class="faq" id="faq">
+      <div class="conteneur faq-grille"><div><h2>Questions fréquentes</h2><p class="intro">Quelques réponses avant de nous contacter.</p></div>
+        <div class="faq-liste">
+          <details><summary>À quelle fréquence faut-il entretenir un climatiseur ?</summary><p>La fréquence dépend de l’usage, de l’environnement et des recommandations du fabricant. Un contrôle régulier est utile, surtout en période d’utilisation intensive.</p></details>
+          <details><summary>Pourquoi mon climatiseur ne refroidit-il plus correctement ?</summary><p>Plusieurs causes sont possibles : filtres encrassés, échange thermique insuffisant, problème électrique ou anomalie du circuit frigorifique. Un diagnostic est nécessaire avant toute réparation.</p></details>
+          <details><summary>Pouvez-vous m’aider à choisir la puissance ?</summary><p>Oui. La surface est un premier repère, mais l’exposition au soleil, la hauteur, l’isolation, les occupants et les appareils influencent aussi le dimensionnement.</p></details>
+          <details><summary>Comment demander une intervention ?</summary><p>Écrivez-nous sur WhatsApp en précisant votre quartier, le type d’appareil et le problème ou le service souhaité.</p></details>
+        </div>
+      </div>
+    </section>
+
+    <section class="apropos" id="apropos">
+      <div class="conteneur apropos-grille"><div><h2>À propos d’Élite Froid</h2><p class="intro">Élite Froid est un service de climatisation générale à Kinshasa, orienté vers le confort, la qualité d’installation et le suivi des équipements.</p></div>
+        <ul class="valeurs"><li><h3>Le confort avant tout</h3><p>Des solutions pensées pour améliorer le confort des maisons, bureaux et commerces.</p></li><li><h3>Une approche technique</h3><p>Chaque intervention commence par la compréhension du besoin et la vérification de l’installation.</p></li><li><h3>Un contact simple</h3><p>Vous pouvez expliquer votre demande directement par téléphone ou WhatsApp.</p></li></ul>
+      </div>
+    </section>
+
+    <section class="contact" id="contact">
+      <div class="conteneur contact-grille"><div><h2>Contactez Élite Froid</h2><p class="intro">Parlons de votre projet ou du problème rencontré avec votre climatiseur.</p>
+        <dl class="coordonnees"><div><dt>Téléphone / WhatsApp</dt><dd><a href="tel:+243987554402">+243 987 554 402</a></dd></div><div><dt>Zone d’intervention</dt><dd>Kinshasa, République démocratique du Congo</dd></div><div><dt>Disponibilité</dt><dd>Sur prise de contact et confirmation du rendez-vous</dd></div></dl>
+      </div><aside class="carte-contact"><h3>Besoin d’une intervention ?</h3><p>Envoyez votre demande. Nous pourrons échanger sur votre appareil et les prochaines étapes.</p><div class="boutons"><a class="bouton bouton-whatsapp" href="https://wa.me/243987554402?text=Bonjour%20%C3%89lite%20Froid%2C%20je%20souhaite%20prendre%20contact." target="_blank" rel="noopener noreferrer"><svg><use href="#i-bulle"/></svg>Discuter sur WhatsApp</a><a class="bouton bouton-appel" href="tel:+243987554402"><svg><use href="#i-tel"/></svg>Appeler le +243 987 554 402</a></div>
+        <div class="partage"><p>Partagez le site avec vos proches.</p><button class="bouton bouton-partage" id="partager" type="button">Partager le site</button></div>
+      </aside></div>
+    </section>
+  </main>
+
+  <footer><div class="conteneur"><span>© <span id="annee"></span> Élite Froid — Climatisation à Kinshasa</span><div class="footer-liens"><a href="#accueil">Retour en haut ↑</a><button class="lien-partage" id="copier-lien" type="button">Copier le lien</button></div></div></footer>
+
+  <div class="barre-mobile" aria-label="Actions rapides"><a class="bouton bouton-whatsapp" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer"><svg><use href="#i-bulle"/></svg>WhatsApp</a><a class="bouton bouton-appel" href="tel:+243987554402"><svg><use href="#i-tel"/></svg>Appeler</a><a class="bouton bouton-messenger" href="#contact">Contact</a></div>
+
+  <dialog class="visionneuse" id="visionneuse"><button class="visionneuse-fermer" type="button" aria-label="Fermer">×</button><img id="image-agrandie" alt=""><p id="legende-agrandie"></p></dialog>
+
+  <script>
+    (() => {
+      'use strict';
+      const phone = '243987554402';
+      const byId = (id) => document.getElementById(id);
+      byId('annee').textContent = new Date().getFullYear();
+
+      // Calcul indicatif : base de 500 BTU/h par m², puis facteurs de correction.
+      const updateCapacity = () => {
+        const l = Number(byId('longueur').value);
+        const w = Number(byId('largeur').value);
+        if (!(l > 0 && w > 0)) return;
+        const area = l * w;
+        let btu = area * 500 * Number(byId('exposition').value);
+        if (byId('personnes').checked) btu *= 1.10;
+        if (byId('isolation').checked) btu *= 1.15;
+        const steps = [9000, 12000, 18000, 24000, 30000, 36000, 48000, 60000];
+        const rounded = steps.find(v => v >= btu) || Math.ceil(btu / 6000) * 6000;
+        byId('res-btu').textContent = rounded.toLocaleString('fr-FR');
+        byId('res-cv').textContent = 'Environ ' + (rounded / 9000).toLocaleString('fr-FR', {maximumFractionDigits:1}) + ' CV (indicatif)';
+        byId('res-surface').textContent = 'Surface calculée : ' + area.toLocaleString('fr-FR', {maximumFractionDigits:1}) + ' m²';
+        const msg = `Bonjour Élite Froid, ma pièce mesure ${l} m × ${w} m (${area.toFixed(1)} m²). Le calculateur indique environ ${rounded} BTU/h. Pouvez-vous me conseiller ?`;
+        byId('devis-calcul').href = `https://wa.me/${phone}?text=${encodeURIComponent(msg)}`;
+      };
+      byId('calcul-form').addEventListener('input', updateCapacity);
+      updateCapacity();
+
+      // Visionneuse de la galerie.
+      const dialog = byId('visionneuse');
+      document.querySelectorAll('.photo img').forEach(img => {
+        img.tabIndex = 0;
+        img.addEventListener('click', () => {
+          byId('image-agrandie').src = img.src;
+          byId('image-agrandie').alt = img.alt;
+          byId('legende-agrandie').textContent = img.closest('figure').querySelector('figcaption')?.textContent || img.alt;
+          if (typeof dialog.showModal === 'function') dialog.showModal();
+        });
+        img.addEventListener('keydown', e => { if (e.key === 'Enter' || e.key === ' ') { e.preventDefault(); img.click(); } });
+      });
+      dialog.querySelector('.visionneuse-fermer').addEventListener('click', () => dialog.close());
+      dialog.addEventListener('click', e => { if (e.target === dialog) dialog.close(); });
+
+      const shareData = { title: 'Élite Froid', text: 'Découvrez Élite Froid, climatisation générale à Kinshasa.', url: location.href };
+      byId('partager').addEventListener('click', async () => {
+        if (navigator.share) { try { await navigator.share(shareData); } catch (e) { /* partage annulé */ } }
+        else { await copyLink(); alert('Lien du site copié.'); }
+      });
+      async function copyLink() {
+        try { await navigator.clipboard.writeText(location.href); }
+        catch (e) {
+          const field = document.createElement('textarea'); field.value = location.href; document.body.appendChild(field); field.select(); document.execCommand('copy'); field.remove();
+        }
+      }
+      byId('copier-lien').addEventListener('click', async () => { await copyLink(); alert('Lien du site copié.'); });
+    })();
+  </script>
+</body>
+</html>
+  
       
