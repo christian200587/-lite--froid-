@@ -3,17 +3,16 @@
 <head>
   <meta charset="UTF-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <meta name="description" content="Élite Froid, climatisation générale à Kinshasa : installation, entretien et dépannage de climatiseurs pour maisons, bureaux et commerces.">
+  <meta name="description" content="Élite Froid à Kinshasa : dépannage, entretien et installation de frigos, congélateurs et climatiseurs pour maisons, bureaux et commerces.">
   <meta name="theme-color" content="#0a2540">
-  <title>Élite Froid | Climatisation à Kinshasa</title>
+  <title>Élite Froid | Frigos, congélateurs et climatisation à Kinshasa</title>
 
-  <!-- Aperçu du lien quand on le partage (WhatsApp, Facebook, Messenger…) -->
   <meta property="og:type" content="website">
   <meta property="og:site_name" content="Élite Froid">
   <meta property="og:locale" content="fr_FR">
   <meta property="og:url" content="https://christian200587.github.io/-lite--froid-/">
-  <meta property="og:title" content="Élite Froid, climatisation à Kinshasa">
-  <meta property="og:description" content="Installation, entretien et dépannage de climatiseurs pour maisons, bureaux et commerces. Écrivez-nous sur WhatsApp.">
+  <meta property="og:title" content="Élite Froid, froid et climatisation à Kinshasa">
+  <meta property="og:description" content="Frigo, congélateur ou clim en panne ? Dépannage, entretien et installation à Kinshasa. Écrivez-nous sur WhatsApp.">
   <meta property="og:image" content="https://christian200587.github.io/-lite--froid-/apercu.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -27,18 +26,15 @@
   <link href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@62..125,400..800&display=swap" rel="stylesheet">
 
   <style>
-    /* =========================================================
-       COULEURS DU SITE — modifiez ici pour changer tout le site
-       ========================================================= */
     :root {
-      --nuit: #0a2540;        /* bleu nuit : en-tête, hero, pied de page */
-      --bleu: #1565c0;        /* bleu principal : titres, liens */
-      --givre: #9adcf5;       /* bleu givre : bouton Messenger */
-      --glacier: #eaf5fb;     /* fond clair des sections */
-      --soleil: #ffb703;      /* jaune soleil : bouton WhatsApp */
+      --nuit: #0a2540;
+      --bleu: #1565c0;
+      --givre: #9adcf5;
+      --glacier: #eaf5fb;
+      --soleil: #ffb703;
       --soleil-fonce: #f29e00;
-      --encre: #10283f;       /* texte */
-      --gris: #4e6579;        /* texte secondaire */
+      --encre: #10283f;
+      --gris: #4e6579;
       --ligne: #d3e6f1;
       --blanc: #ffffff;
     }
@@ -73,7 +69,6 @@
     }
     .intro { color: var(--gris); max-width: 58ch; margin: 14px 0 0; }
 
-    /* ---------- Boutons de contact ---------- */
     .boutons { display: flex; flex-wrap: wrap; gap: 12px; }
 
     .bouton {
@@ -104,7 +99,6 @@
     .bouton-contour { border-color: var(--nuit); color: var(--nuit); background: transparent; }
     .bouton-contour:hover { background: var(--nuit); color: var(--blanc); }
 
-    /* ---------- En-tête ---------- */
     header {
       position: sticky; top: 0; z-index: 20;
       background: var(--nuit);
@@ -117,13 +111,13 @@
       font-stretch: 125%; font-weight: 800; font-size: 1.15rem;
       text-decoration: none; letter-spacing: .02em;
     }
+    .logo-anneau { display: block; height: 48px; width: auto; }
     .logo-image { display: block; height: 26px; width: auto; }
     nav { display: flex; gap: 24px; margin-left: auto; }
     nav a { text-decoration: none; font-size: .95rem; color: #cfe3f2; }
     nav a:hover { color: var(--blanc); }
     .entete-bouton { padding: 9px 16px; font-size: .9rem; }
 
-    /* ---------- Hero ---------- */
     .hero {
       background: var(--nuit);
       color: var(--blanc);
@@ -139,10 +133,11 @@
     .hero h1 {
       font-stretch: 122%;
       font-weight: 800;
-      font-size: clamp(2.3rem, 5.6vw, 4.1rem);
+      font-size: clamp(2.1rem, 5.2vw, 3.6rem);
       letter-spacing: -0.015em;
-      max-width: 15ch;
+      max-width: 18ch;
     }
+    .hero h1 em { font-style: normal; color: var(--givre); }
     .hero .intro { color: #c7dcec; font-size: 1.13rem; margin: 22px 0 32px; }
 
     .statut {
@@ -156,7 +151,6 @@
     .statut.ouvert::before { background: #47d18c; box-shadow: 0 0 0 4px rgba(71,209,140,.18); }
     .statut.ferme::before { background: #ff8a65; }
 
-    /* Le climatiseur illustré */
     .clim-scene { position: relative; padding: 30px 0 0; }
     .clim {
       position: relative;
@@ -165,7 +159,7 @@
       height: 150px;
       box-shadow: 0 30px 60px rgba(0,0,0,.35), inset 0 -10px 0 #d2e2ec;
     }
-    .clim::after {               /* volet de soufflage */
+    .clim::after {
       content: ""; position: absolute; left: 9%; right: 9%; bottom: 20px;
       height: 10px; border-radius: 6px; background: #b9cfdc;
     }
@@ -211,11 +205,9 @@
     }
     .dehors strong { font-stretch: 75%; font-size: 1.9rem; font-weight: 700; }
 
-    /* ---------- Sections ---------- */
     section { padding: 88px 0; }
     .entete-section { margin-bottom: 40px; }
 
-    /* Problèmes */
     .problemes { background: var(--blanc); }
     .liste-problemes {
       list-style: none; margin: 0; padding: 0;
@@ -240,7 +232,6 @@
       padding-left: 18px; border-left: 4px solid var(--soleil);
     }
 
-    /* Services */
     .services-liste { display: grid; gap: 18px; }
     .service {
       display: grid;
@@ -258,7 +249,6 @@
     .service ul li { margin: 3px 0; }
     .service .bouton { padding: 11px 18px; font-size: .92rem; }
 
-    /* Réalisations */
     .realisations { background: var(--blanc); }
     .galerie {
       display: grid;
@@ -290,7 +280,6 @@
       background: var(--blanc); color: var(--nuit);
     }
 
-    /* Déroulement (vraie suite d'étapes) */
     .deroulement { background: var(--nuit); color: var(--blanc); }
     .deroulement h2 { color: var(--blanc); }
     .deroulement .intro { color: #c7dcec; }
@@ -308,7 +297,6 @@
     .etapes h3 { font-size: 1.15rem; margin-bottom: 6px; }
     .etapes p { margin: 0; color: #c7dcec; font-size: .98rem; }
 
-    /* Formulaire de demande */
     .demande-grille { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
     .formulaire {
       background: var(--blanc); border-radius: 22px; padding: 32px;
@@ -336,7 +324,6 @@
     .erreur { grid-column: 1 / -1; margin: 0; color: #b3261e; font-weight: 600; min-height: 1.6em; }
     .formulaire .boutons { grid-column: 1 / -1; }
 
-    /* Calculateur */
     .calcul { background: var(--glacier); }
     .calcul-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
     .calcul-form { display: grid; gap: 18px; margin-top: 28px; }
@@ -363,7 +350,6 @@
     .formule .arrondi { margin-top: 4px; }
     .resultat .bouton { width: 100%; justify-content: center; }
 
-    /* Questions fréquentes */
     .faq { background: var(--blanc); }
     .faq-grille { display: grid; grid-template-columns: .8fr 1.2fr; gap: 56px; align-items: start; }
     .faq-liste { border-top: 1px solid var(--ligne); }
@@ -381,7 +367,6 @@
     .faq details p { margin: 0 0 20px; color: var(--gris); max-width: 62ch; }
     .faq details a { color: var(--bleu); font-weight: 600; }
 
-    /* Partage */
     .partage { margin-top: 26px; padding-top: 22px; border-top: 1px solid rgba(255,255,255,.14); }
     .partage p { margin: 0 0 12px; font-size: .95rem; }
     .bouton-partage { width: 100%; justify-content: center; background: var(--blanc); color: var(--nuit); }
@@ -389,14 +374,12 @@
     .footer-liens { display: flex; gap: 24px; align-items: center; }
     .lien-partage { background: none; border: 0; padding: 0; font: inherit; color: #cfe3f2; text-decoration: underline; cursor: pointer; }
 
-    /* À propos */
     .apropos { background: var(--blanc); }
     .apropos-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; }
     .valeurs { list-style: none; margin: 0; padding: 0; display: grid; gap: 22px; }
     .valeurs h3 { font-size: 1.15rem; color: var(--nuit); margin-bottom: 4px; }
     .valeurs p { margin: 0; color: var(--gris); }
 
-    /* Contact */
     .contact { background: var(--glacier); }
     .contact-grille { display: grid; grid-template-columns: 1fr 1fr; gap: 56px; align-items: start; }
     .coordonnees { display: grid; gap: 22px; margin: 0; }
@@ -422,10 +405,8 @@
     footer .conteneur { display: flex; flex-wrap: wrap; gap: 12px 28px; justify-content: space-between; }
     footer a { color: #cfe3f2; }
 
-    /* Barre de contact fixe (mobile) */
     .barre-mobile { display: none; }
 
-    /* ---------- Mobile ---------- */
     @media (max-width: 900px) {
       .hero-grille, .demande-grille, .apropos-grille, .contact-grille { grid-template-columns: 1fr; gap: 40px; }
       .clim-scene { max-width: 460px; }
@@ -456,51 +437,19 @@
         padding: 10px 12px calc(10px + env(safe-area-inset-bottom));
         background: var(--nuit); border-top: 1px solid rgba(255,255,255,.12);
       }
-      .barre-mobile .bouton { justify-content: center; padding: 12px 8px; font-size: .9rem; gap: 7px; }
-      .barre-mobile .bouton svg { width: 18px; height: 18px; }
-    }
-
-    @media (prefers-reduced-motion: reduce) {
-      html { scroll-behavior: auto; }
-      .souffle span { animation: none; opacity: .6; transform: translateY(20px); }
-      * { transition: none !important; }
-    }
-  </style>
-  <script type="application/ld+json">
-  {
-    "@context": "https://schema.org",
-    "@type": "HVACBusiness",
-    "name": "Élite Froid",
-    "description": "Climatisation générale à Kinshasa : installation, entretien et dépannage de climatiseurs pour maisons, bureaux et commerces.",
-    "url": "https://christian200587.github.io/-lite--froid-/",
-    "image": "https://christian200587.github.io/-lite--froid-/apercu.jpg",
-    "telephone": "+243987554402",
-    "email": "elitefroid7.cd@gmail.com",
-    "areaServed": "Kinshasa",
-    "address": { "@type": "PostalAddress", "addressLocality": "Kinshasa", "addressCountry": "CD" },
-    "openingHoursSpecification": [
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": ["Monday","Tuesday","Wednesday","Thursday","Friday"], "opens": "08:00", "closes": "16:00" },
-      { "@type": "OpeningHoursSpecification", "dayOfWeek": "Saturday", "opens": "10:00", "closes": "16:00" }
-    ],
-    "sameAs": ["https://www.facebook.com/share/1JcVJea5nt/"]
-  }
-  </script>
-</head>
-
-<body>
-  <!-- Icônes réutilisées -->
+      .barre-mobile .bouton { justify-content: center; padding: 12px 8px; font-size: .9rem; gap: 7px<body>
   <svg width="0" height="0" style="position:absolute" aria-hidden="true">
     <symbol id="i-bulle" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3a9 9 0 0 0-7.8 13.5L3 21l4.6-1.2A9 9 0 1 0 12 3Z"/><path fill="currentColor" d="M9.2 8.3c.2-.4.5-.4.7-.4h.5c.2 0 .4 0 .5.4l.7 1.6c.1.2 0 .4-.1.6l-.5.6c-.1.1-.2.3 0 .5.3.6 1.4 1.9 2.7 2.4.2.1.4 0 .5-.1l.6-.7c.2-.2.4-.2.6-.1l1.5.7c.2.1.4.2.4.4 0 .5-.1 1.3-.9 1.7-.7.4-1.9.5-3.6-.3-2.2-1-3.6-3.2-3.8-3.6-.3-.5-.9-1.6-.1-3.1Z"/></symbol>
     <symbol id="i-message" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M12 3C7 3 3 6.7 3 11.3c0 2.6 1.3 4.9 3.3 6.4V21l3-1.7c.9.3 1.8.4 2.7.4 5 0 9-3.7 9-8.4S17 3 12 3Z"/><path fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" d="m7.5 13.5 3-3.2 2.4 2 3.6-3.8"/></symbol>
     <symbol id="i-partage" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="18" cy="5" r="3"/><circle cx="6" cy="12" r="3"/><circle cx="18" cy="19" r="3"/><path d="m8.6 13.5 6.8 4M15.4 6.5l-6.8 4"/></g></symbol>
     <symbol id="i-tel" viewBox="0 0 24 24"><path fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" d="M5 3h3.5l1.7 4.3-2.2 1.4a11 11 0 0 0 6.3 6.3l1.4-2.2L20 14.5V18a2 2 0 0 1-2 2A16 16 0 0 1 3 5a2 2 0 0 1 2-2Z"/></symbol>
-    <symbol id="i-flocon" viewBox="0 0 24 24"><g fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4 10.5l3.5-.3L6 7M18 7l-1.5 3.2 3.5.3M4 13.5l3.5.3L6 17M18 17l-1.5-3.2 3.5-.3"/></g></symbol>
   </svg>
 
   <header>
     <div class="conteneur navigation">
       <a class="logo" href="#accueil" aria-label="Élite Froid, accueil">
-        <svg class="logo-image" viewBox="0 0 148.1 26" width="148.1" height="26" aria-hidden="true" focusable="false"><g transform="scale(1.0833333333333333)"><g fill="none" stroke="#9adcf5" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v20M3.3 7l17.4 10M3.3 17 20.7 7"/><path d="m9 4 3 2 3-2M9 20l3-2 3 2M4 10.5l3.5-.3L6 7M18 7l-1.5 3.2 3.5.3M4 13.5l3.5.3L6 17M18 17l-1.5-3.2 3.5-.3"/></g></g><path transform="translate(36.0,19.693359375)" fill="#ffffff" d="M0.8624999999999999 0.0H10.835156249999999V-2.74921875H4.096875V-5.390625H10.323046875V-8.058984375H4.096875V-10.6375H10.835156249999999V-13.386718749999998H0.8624999999999999ZM4.6359375 -14.536718749999999H6.747265625L9.244921875 -17.402734374999998H6.3160156249999995Z M12.6226875 0.0H21.786749999999998V-2.74921875H15.857062499999998V-13.386718749999998H12.6226875Z M26.62896875 -13.386718749999998H23.39459375V0.0H26.62896875Z M28.2368125 -10.6375H32.180953124999995V0.0H35.415328124999995V-10.6375H39.35048437499999V-13.386718749999998H28.2368125Z M40.958328124999994 0.0H50.930984374999994V-2.74921875H44.192703124999994V-5.390625H50.418875V-8.058984375H44.192703124999994V-10.6375H50.930984374999994V-13.386718749999998H40.958328124999994Z  M56.76112499999999 0.0H59.99549999999999V-5.130078125H66.02401562499999V-7.789453125H59.99549999999999V-10.6375H66.42831249999999V-13.386718749999998H56.76112499999999Z M68.03615624999999 0.0H71.27053124999999V-4.447265625H73.35490625L75.53810937499999 0.0H78.95217187499999L76.382640625 -5.1031249999999995C77.78420312499999 -5.830859374999999 78.60178124999999 -7.142578124999999 78.60178124999999 -8.858593749999999C78.60178124999999 -11.634765624999998 76.652171875 -13.386718749999998 73.5525625 -13.386718749999998H68.03615624999999ZM71.27053124999999 -6.9898437499999995V-10.736328125H73.327953125C74.6306875 -10.736328125 75.43928125 -9.999609374999999 75.43928125 -8.858593749999999C75.43928125 -7.726562499999999 74.6306875 -6.9898437499999995 73.33693749999999 -6.9898437499999995Z M86.51665625 0.21562499999999998C90.12837499999999 0.21562499999999998 92.91353124999999 -2.3269531249999997 92.91353124999999 -6.684374999999999C92.91353124999999 -11.05078125 90.12837499999999 -13.60234375 86.51665625 -13.60234375C82.88696875 -13.60234375 80.11079687499999 -11.05078125 80.11079687499999 -6.684374999999999C80.11079687499999 -2.344921875 82.88696875 0.21562499999999998 86.51665625 0.21562499999999998ZM86.51665625 -2.60546875C84.594 -2.60546875 83.363140625 -4.096875 83.363140625 -6.684374999999999C83.363140625 -9.280859374999999 84.594 -10.78125 86.51665625 -10.78125C88.43032812499999 -10.78125 89.6611875 -9.280859374999999 89.6611875 -6.684374999999999C89.6611875 -4.096875 88.43032812499999 -2.60546875 86.51665625 -2.60546875Z M97.84559374999999 -13.386718749999998H94.61121874999999V0.0H97.84559374999999Z M104.906953125 0.0C109.02179687499999 0.0 111.59132812499999 -2.60546875 111.59132812499999 -6.693359374999999C111.59132812499999 -10.78125 108.98585937499999 -13.386718749999998 104.906953125 -13.386718749999998H99.93859375V0.0ZM103.17296875 -2.6953125V-10.69140625H104.70929687499999C107.171015625 -10.69140625 108.338984375 -9.334765625 108.338984375 -6.693359374999999C108.338984375 -4.0609375 107.19796875 -2.6953125 104.745234375 -2.6953125Z"/></svg>
+        <img class="logo-anneau" src="logo-anneau.png" width="48" height="48" alt="">
+        <svg class="logo-image" viewBox="36 0 112.1 26" width="112.1" height="26" aria-hidden="true" focusable="false"><path transform="translate(36.0,19.693359375)" fill="#ffffff" d="M0.8624999999999999 0.0H10.835156249999999V-2.74921875H4.096875V-5.390625H10.323046875V-8.058984375H4.096875V-10.6375H10.835156249999999V-13.386718749999998H0.8624999999999999ZM4.6359375 -14.536718749999999H6.747265625L9.244921875 -17.402734374999998H6.3160156249999995Z M12.6226875 0.0H21.786749999999998V-2.74921875H15.857062499999998V-13.386718749999998H12.6226875Z M26.62896875 -13.386718749999998H23.39459375V0.0H26.62896875Z M28.2368125 -10.6375H32.180953124999995V0.0H35.415328124999995V-10.6375H39.35048437499999V-13.386718749999998H28.2368125Z M40.958328124999994 0.0H50.930984374999994V-2.74921875H44.192703124999994V-5.390625H50.418875V-8.058984375H44.192703124999994V-10.6375H50.930984374999994V-13.386718749999998H40.958328124999994Z  M56.76112499999999 0.0H59.99549999999999V-5.130078125H66.02401562499999V-7.789453125H59.99549999999999V-10.6375H66.42831249999999V-13.386718749999998H56.76112499999999Z M68.03615624999999 0.0H71.27053124999999V-4.447265625H73.35490625L75.53810937499999 0.0H78.95217187499999L76.382640625 -5.1031249999999995C77.78420312499999 -5.830859374999999 78.60178124999999 -7.142578124999999 78.60178124999999 -8.858593749999999C78.60178124999999 -11.634765624999998 76.652171875 -13.386718749999998 73.5525625 -13.386718749999998H68.03615624999999ZM71.27053124999999 -6.9898437499999995V-10.736328125H73.327953125C74.6306875 -10.736328125 75.43928125 -9.999609374999999 75.43928125 -8.858593749999999C75.43928125 -7.726562499999999 74.6306875 -6.9898437499999995 73.33693749999999 -6.9898437499999995Z M86.51665625 0.21562499999999998C90.12837499999999 0.21562499999999998 92.91353124999999 -2.3269531249999997 92.91353124999999 -6.684374999999999C92.91353124999999 -11.05078125 90.12837499999999 -13.60234375 86.51665625 -13.60234375C82.88696875 -13.60234375 80.11079687499999 -11.05078125 80.11079687499999 -6.684374999999999C80.11079687499999 -2.344921875 82.88696875 0.21562499999999998 86.51665625 0.21562499999999998ZM86.51665625 -2.60546875C84.594 -2.60546875 83.363140625 -4.096875 83.363140625 -6.684374999999999C83.363140625 -9.280859374999999 84.594 -10.78125 86.51665625 -10.78125C88.43032812499999 -10.78125 89.6611875 -9.280859374999999 89.6611875 -6.684374999999999C89.6611875 -4.096875 88.43032812499999 -2.60546875 86.51665625 -2.60546875Z M97.84559374999999 -13.386718749999998H94.61121874999999V0.0H97.84559374999999Z M104.906953125 0.0C109.02179687499999 0.0 111.59132812499999 -2.60546875 111.59132812499999 -6.693359374999999C111.59132812499999 -10.78125 108.98585937499999 -13.386718749999998 104.906953125 -13.386718749999998H99.93859375V0.0ZM103.17296875 -2.6953125V-10.69140625H104.70929687499999C107.171015625 -10.69140625 108.338984375 -9.334765625 108.338984375 -6.693359374999999C108.338984375 -4.0609375 107.19796875 -2.6953125 104.745234375 -2.6953125Z"/></svg>
       </a>
       <nav aria-label="Navigation principale">
         <a href="#services">Services</a>
@@ -516,14 +465,14 @@
   </header>
 
   <main>
-    <!-- HERO -->
     <section class="hero" id="accueil">
       <div class="conteneur hero-grille">
         <div>
-          <h1>Dehors, Kinshasa chauffe. Chez vous, l’air reste frais.</h1>
+          <h1>Frigo, congélateur ou clim <em>en panne ?</em></h1>
           <p class="intro">
-            Élite Froid installe, entretient et dépanne les climatiseurs des maisons,
-            bureaux et commerces. Expliquez-nous votre besoin, on vous répond directement.
+            On vient chez vous à Kinshasa. Élite Froid dépanne, entretient et installe
+            vos frigos, congélateurs et climatiseurs, pour les maisons, bureaux et
+            commerces. Expliquez-nous votre besoin, on vous répond directement.
           </p>
           <div class="boutons">
             <a class="bouton bouton-whatsapp" data-contact="whatsapp" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
@@ -553,27 +502,30 @@
       </div>
     </section>
 
-    <!-- PROBLÈMES COURANTS -->
     <section class="problemes" id="problemes">
       <div class="conteneur">
         <div class="entete-section">
-          <h2>Votre climatiseur fait des siennes ?</h2>
+          <h2>Votre clim, frigo ou congélateur fait des siennes ?</h2>
           <p class="intro">Choisissez ce qui ressemble à votre situation : le message WhatsApp s’écrit tout seul, il vous reste à l’envoyer.</p>
         </div>
 
         <ul class="liste-problemes">
+          <li><a data-wa="Bonjour Élite Froid, mon frigo ne refroidit plus. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
+            <span class="symptome">Frigo : il ne refroidit plus</span><span class="action">Signaler</span></a></li>
+          <li><a data-wa="Bonjour Élite Froid, mon congélateur ne congèle plus. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
+            <span class="symptome">Congélateur : il ne congèle plus</span><span class="action">Signaler</span></a></li>
           <li><a data-wa="Bonjour Élite Froid, mon climatiseur refroidit moins bien qu'avant. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">Il refroidit moins bien</span><span class="action">Signaler</span></a></li>
+            <span class="symptome">Clim : elle refroidit moins bien</span><span class="action">Signaler</span></a></li>
           <li><a data-wa="Bonjour Élite Froid, mon climatiseur fait un bruit inhabituel. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">Il fait un bruit inhabituel</span><span class="action">Signaler</span></a></li>
+            <span class="symptome">Clim : bruit inhabituel</span><span class="action">Signaler</span></a></li>
           <li><a data-wa="Bonjour Élite Froid, mon climatiseur dégage une mauvaise odeur. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">Il dégage une mauvaise odeur</span><span class="action">Signaler</span></a></li>
+            <span class="symptome">Clim : mauvaise odeur</span><span class="action">Signaler</span></a></li>
           <li><a data-wa="Bonjour Élite Froid, de l'eau coule de mon climatiseur. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">De l’eau coule de l’appareil</span><span class="action">Signaler</span></a></li>
+            <span class="symptome">Clim : de l’eau coule de l’appareil</span><span class="action">Signaler</span></a></li>
           <li><a data-wa="Bonjour Élite Froid, mon climatiseur ne démarre plus. Pouvez-vous m'aider ?" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">Il ne démarre plus</span><span class="action">Signaler</span></a></li>
-          <li><a data-wa="Bonjour Élite Froid, je souhaite programmer l'entretien de mon climatiseur." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
-            <span class="symptome">Il n’a pas été nettoyé depuis longtemps</span><span class="action">Planifier</span></a></li>
+            <span class="symptome">Clim : elle ne démarre plus</span><span class="action">Signaler</span></a></li>
+          <li><a data-wa="Bonjour Élite Froid, je souhaite programmer l'entretien de mon appareil (clim, frigo ou congélateur)." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
+            <span class="symptome">Il n’a pas été entretenu depuis longtemps</span><span class="action">Planifier</span></a></li>
         </ul>
 
         <p class="note-conseil">
@@ -585,26 +537,24 @@
       </div>
     </section>
 
-    <!-- SERVICES -->
     <section id="services">
       <div class="conteneur">
         <div class="entete-section">
           <h2>Nos services</h2>
-          <p class="intro">Pour la maison, le bureau ou le commerce.</p>
+          <p class="intro">Frigos, congélateurs et climatisation, pour la maison, le bureau ou le commerce.</p>
         </div>
 
         <div class="services-liste">
           <article class="service">
-            <h3>Installation</h3>
+            <h3>Dépannage</h3>
             <div>
-              <p>Vous voulez installer un climatiseur ? On regarde votre espace avec vous et on vous conseille sur la solution adaptée.</p>
+              <p>Votre frigo, votre congélateur ou votre clim rencontre un problème ? Décrivez-nous la situation, on vous explique ce qu’il faut faire et on convient d’un passage.</p>
               <ul>
-                <li>Conseil sur le type et la puissance de l’appareil</li>
-                <li>Pose de l’unité intérieure et extérieure</li>
-                <li>Mise en service et explications d’utilisation</li>
+                <li>Diagnostic de la panne</li>
+                <li>Réparation et explication du travail réalisé</li>
               </ul>
             </div>
-            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, je souhaite faire installer un climatiseur." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Demander une installation</a>
+            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, mon appareil (clim, frigo ou congélateur) est en panne, j'ai besoin d'un dépannage." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Demander un dépannage</a>
           </article>
 
           <article class="service">
@@ -612,30 +562,30 @@
             <div>
               <p>Un appareil bien suivi fonctionne mieux et dure plus longtemps.</p>
               <ul>
-                <li>Nettoyage des filtres et de l’unité intérieure</li>
-                <li>Contrôle du fonctionnement général</li>
+                <li>Nettoyage des filtres et de l’unité intérieure des climatiseurs</li>
+                <li>Contrôle du fonctionnement général des clims, frigos et congélateurs</li>
                 <li>Conseils pour l’usage au quotidien</li>
               </ul>
             </div>
-            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, je souhaite programmer un entretien de climatiseur." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Programmer un entretien</a>
+            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, je souhaite programmer un entretien (clim, frigo ou congélateur)." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Programmer un entretien</a>
           </article>
 
           <article class="service">
-            <h3>Dépannage</h3>
+            <h3>Installation</h3>
             <div>
-              <p>Votre climatiseur rencontre un problème ? Décrivez-nous la situation, on vous explique ce qu’il faut faire et on convient d’un passage.</p>
+              <p>Vous voulez installer un climatiseur, un frigo ou un congélateur ? On regarde votre espace avec vous et on vous conseille sur la solution adaptée.</p>
               <ul>
-                <li>Diagnostic de la panne</li>
-                <li>Réparation et explication du travail réalisé</li>
+                <li>Conseil sur le type et la puissance de l’appareil</li>
+                <li>Pose et raccordement (unités intérieure et extérieure pour une clim)</li>
+                <li>Mise en service et explications d’utilisation</li>
               </ul>
             </div>
-            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, mon climatiseur est en panne, j'ai besoin d'un dépannage." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Demander un dépannage</a>
+            <a class="bouton bouton-contour" data-wa="Bonjour Élite Froid, je souhaite faire installer un appareil (clim, frigo ou congélateur)." href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">Demander une installation</a>
           </article>
         </div>
       </div>
     </section>
 
-    <!-- CALCULATEUR -->
     <section class="calcul" id="calculateur">
       <div class="conteneur calcul-grille">
         <div>
@@ -704,7 +654,6 @@
       </div>
     </section>
 
-    <!-- RÉALISATIONS -->
     <section class="realisations" id="realisations">
       <div class="conteneur">
         <div class="entete-section">
@@ -731,7 +680,6 @@
       <button type="button" class="visionneuse-fermer" id="visionneuse-fermer" aria-label="Fermer">×</button>
     </dialog>
 
-    <!-- DÉROULEMENT -->
     <section class="deroulement" id="deroulement">
       <div class="conteneur">
         <div class="entete-section">
@@ -741,78 +689,27 @@
         <ol class="etapes">
           <li><h3>Vous nous écrivez</h3><p>Par WhatsApp, Messenger, téléphone ou avec le formulaire ci-dessous.</p></li>
           <li><h3>On discute du besoin</h3><p>Type de lieu, appareil, problème constaté : on prend le temps de comprendre.</p></li>
-          <li><h3>On intervient</h3><p>Installation, entretien ou dépannage, avec soin et en vous expliquant le travail.</p></li>
+          <li><h3>On intervient</h3><p>Dépannage, entretien ou installation, avec soin et en vous expliquant le travail.</p></li>
           <li><h3>On reste joignables</h3><p>Une question après l’intervention ? Écrivez-nous, on vous répond.</p></li>
         </ol>
       </div>
     </section>
 
-    <!-- FORMULAIRE -->
-    <section id="demande">
-      <div class="conteneur demande-grille">
-        <div>
-          <h2>Faire une demande</h2>
-          <p class="intro">
-            Remplissez ces quelques champs. Votre demande s’ouvre dans WhatsApp,
-            déjà rédigée : il ne reste qu’à appuyer sur « Envoyer ».
-          </p>
-        </div>
-
-        <form class="formulaire" id="formulaire" novalidate>
-          <div class="champ">
-            <label for="nom">Votre nom</label>
-            <input id="nom" name="nom" autocomplete="name" required>
-          </div>
-          <div class="champ">
-            <label for="commune">Commune ou quartier</label>
-            <input id="commune" name="commune" placeholder="Ex. Gombe, Ngaliema…">
-          </div>
-
-          <fieldset class="champ large">
-            <legend>Type de lieu</legend>
-            <div class="choix">
-              <label><input type="radio" name="lieu" value="Maison" checked> Maison</label>
-              <label><input type="radio" name="lieu" value="Bureau"> Bureau</label>
-              <label><input type="radio" name="lieu" value="Commerce"> Commerce</label>
-            </div>
-          </fieldset>
-
-          <div class="champ large">
-            <label for="service">Service souhaité</label>
-            <select id="service" name="service" required>
-              <option value="">Choisissez un service</option>
-              <option>Installation</option>
-              <option>Entretien</option>
-              <option>Dépannage</option>
-              <option>Autre question</option>
-            </select>
-          </div>
-
-          <div class="champ large">
-            <label for="message">Votre message <span class="facultatif">(facultatif)</span></label>
-            <textarea id="message" name="message" placeholder="Nombre d'appareils, marque, problème constaté…"></textarea>
-          </div>
-
-          <p class="erreur" id="erreur" role="alert"></p>
-
-          <div class="boutons">
-            <button class="bouton bouton-whatsapp" type="submit">
-              <svg aria-hidden="true"><use href="#i-bulle"/></svg>Envoyer sur WhatsApp
-            </button>
-            <button class="bouton bouton-contour" type="button" id="envoi-email">Envoyer par e-mail</button>
-          </div>
-        </form>
-      </div>
-    </section>
-
-    <!-- QUESTIONS FRÉQUENTES -->
-    <section class="faq" id="faq">
+    <section    <section class="faq" id="faq">
       <div class="conteneur faq-grille">
         <div>
           <h2>Questions fréquentes</h2>
           <p class="intro">Une autre question ? Écrivez-nous sur WhatsApp, on vous répond.</p>
         </div>
         <div class="faq-liste">
+          <details>
+            <summary>Intervenez-vous sur les frigos et les congélateurs ?</summary>
+            <p>Oui. Nous faisons le dépannage, l’entretien et l’installation des frigos, des congélateurs et des climatiseurs, à Kinshasa.</p>
+          </details>
+          <details>
+            <summary>Mon frigo ou mon congélateur ne refroidit plus. Que faire ?</summary>
+            <p>Vérifiez d’abord que l’appareil est bien branché et alimenté, et que la porte ferme correctement. Évitez de l’ouvrir inutilement. Si le problème continue, il faut un diagnostic : écrivez-nous sur WhatsApp en décrivant la situation, on convient d’un passage.</p>
+          </details>
           <details>
             <summary>Tous les combien faut-il entretenir un climatiseur ?</summary>
             <p>Cela dépend de l’usage et de la poussière autour de l’appareil. Une clim qui tourne tous les jours a besoin d’un nettoyage des filtres plus souvent qu’une clim utilisée de temps en temps. Dites-nous comment vous l’utilisez et on vous conseille un rythme adapté.</p>
@@ -830,7 +727,7 @@
             <p>Cela dépend du nombre d’appareils, de la distance entre l’unité intérieure et l’unité extérieure, et de l’accès au mur. On vous donne la durée prévue avant de commencer.</p>
           </details>
           <details>
-            <summary>Quelle puissance choisir pour ma pièce ?</summary>
+            <summary>Quelle puissance de clim choisir pour ma pièce ?</summary>
             <p>Utilisez notre <a href="#calculateur">calculateur</a> pour une première estimation. On confirme toujours sur place, car l’ensoleillement, la hauteur du plafond et le nombre de personnes comptent aussi.</p>
           </details>
           <details>
@@ -841,25 +738,24 @@
       </div>
     </section>
 
-    <!-- À PROPOS -->
     <section class="apropos" id="apropos">
       <div class="conteneur apropos-grille">
         <div>
           <h2>Votre confort, notre priorité</h2>
           <p class="intro">
-            Élite Froid est spécialisée dans la climatisation générale à Kinshasa.
-            Nous sommes à votre écoute pour vos projets, vos questions et vos besoins en entretien.
+            Élite Froid est spécialisée dans le froid et la climatisation à Kinshasa :
+            frigos, congélateurs et climatiseurs. Nous sommes à votre écoute pour vos
+            projets, vos questions et vos besoins en dépannage et en entretien.
           </p>
         </div>
         <ul class="valeurs">
           <li><h3>À votre écoute</h3><p>Chaque situation est différente. Nous prenons le temps de comprendre votre besoin avant de proposer quoi que ce soit.</p></li>
-          <li><h3>Un travail attentif</h3><p>Installation, entretien ou dépannage : nous intervenons avec soin et nous vous expliquons ce qui est fait.</p></li>
-          <li><h3>Un espace plus agréable</h3><p>Une climatisation bien suivie rend votre maison, votre bureau ou votre commerce plus confortable au quotidien.</p></li>
+          <li><h3>Un travail attentif</h3><p>Dépannage, entretien ou installation : nous intervenons avec soin et nous vous expliquons ce qui est fait.</p></li>
+          <li><h3>Des appareils bien suivis</h3><p>Une clim, un frigo ou un congélateur bien entretenu fonctionne mieux au quotidien, à la maison comme au commerce.</p></li>
         </ul>
       </div>
     </section>
 
-    <!-- CONTACT -->
     <section class="contact" id="contact">
       <div class="conteneur contact-grille">
         <div>
@@ -917,7 +813,7 @@
 
   <footer>
     <div class="conteneur">
-      <span>© <span id="annee">2026</span> Élite Froid, climatisation générale à Kinshasa</span>
+      <span>© <span id="annee">2026</span> Élite Froid, froid et climatisation à Kinshasa</span>
       <span class="footer-liens">
         <button type="button" class="lien-partage" data-partage>Partager la page</button>
         <a href="#accueil">Retour en haut</a>
@@ -925,7 +821,6 @@
     </div>
   </footer>
 
-  <!-- Barre de contact toujours visible sur téléphone -->
   <div class="barre-mobile">
     <a class="bouton bouton-whatsapp" data-contact="whatsapp" href="https://wa.me/243987554402" target="_blank" rel="noopener noreferrer">
       <svg aria-hidden="true"><use href="#i-bulle"/></svg>WhatsApp
@@ -939,24 +834,18 @@
   </div>
 
   <script>
-    /* =========================================================
-       COORDONNÉES — modifiez uniquement ici
-       Messenger : remplacez par https://m.me/NOM_DE_VOTRE_PAGE
-       (le nom qui apparaît dans l'adresse de votre page Facebook)
-       ========================================================= */
     const CONTACT = {
       whatsapp: "243987554402",
       telephone: "+243987554402",
       email: "elitefroid7.cd@gmail.com",
       facebook: "https://www.facebook.com/share/1JcVJea5nt/",
       messenger: "https://www.facebook.com/share/1JcVJea5nt/",
-      messageParDefaut: "Bonjour Élite Froid, je souhaite obtenir des informations sur vos services de climatisation."
+      messageParDefaut: "Bonjour Élite Froid, je souhaite obtenir des informations sur vos services (frigos, congélateurs, climatisation)."
     };
 
     const lienWhatsApp = (texte) =>
       "https://wa.me/" + CONTACT.whatsapp + "?text=" + encodeURIComponent(texte || CONTACT.messageParDefaut);
 
-    // Mise à jour de tous les liens de contact
     document.querySelectorAll("[data-contact]").forEach((lien) => {
       const type = lien.dataset.contact;
       if (type === "whatsapp") lien.href = lienWhatsApp();
@@ -966,12 +855,10 @@
       if (type === "messenger") lien.href = CONTACT.messenger;
     });
 
-    // Liens WhatsApp avec message pré-rempli (problèmes, services)
     document.querySelectorAll("[data-wa]").forEach((lien) => {
       lien.href = lienWhatsApp(lien.dataset.wa);
     });
 
-    // Statut ouvert / fermé (heure de Kinshasa)
     (function () {
       const statut = document.getElementById("statut");
       try {
@@ -997,10 +884,9 @@
           statut.textContent = "Fermé pour le moment, réouverture " + prochain + ". Vous pouvez déjà nous écrire.";
           statut.classList.add("ferme");
         }
-      } catch (e) { /* on garde le texte des horaires */ }
+      } catch (e) { }
     })();
 
-    // Animation du thermostat : 34° → 22° une seule fois
     (function () {
       const temp = document.getElementById("temp");
       if (window.matchMedia("(prefers-reduced-motion: reduce)").matches) return;
@@ -1013,7 +899,6 @@
       }, 600);
     })();
 
-    // Formulaire → WhatsApp ou e-mail
     (function () {
       const form = document.getElementById("formulaire");
       const erreur = document.getElementById("erreur");
@@ -1028,6 +913,7 @@
           "Bonjour Élite Froid,",
           "Je m'appelle " + nom + ".",
           "Service souhaité : " + service,
+          "Appareil : " + form.appareil.value,
           "Lieu : " + form.lieu.value + (form.commune.value.trim() ? " (" + form.commune.value.trim() + ")" : "")
         ];
         if (form.message.value.trim()) lignes.push("", form.message.value.trim());
@@ -1044,12 +930,11 @@
         const texte = composer();
         if (!texte) return;
         window.location.href = "mailto:" + CONTACT.email +
-          "?subject=" + encodeURIComponent("Demande : " + form.service.value) +
+          "?subject=" + encodeURIComponent("Demande : " + form.service.value + " (" + form.appareil.value + ")") +
           "&body=" + encodeURIComponent(texte);
       });
     })();
 
-    // Galerie : agrandir une photo
     (function () {
       const boite = document.getElementById("visionneuse");
       if (!boite || typeof boite.showModal !== "function") return;
@@ -1070,8 +955,6 @@
       boite.addEventListener("click", (e) => { if (e.target === boite) boite.close(); });
     })();
 
-
-    // Calculateur de puissance : P = S × 600 × ku × ks, arrondi au modèle du commerce
     (function () {
       const form = document.getElementById("calcul-form");
       if (!form) return;
@@ -1121,10 +1004,9 @@
       calculer();
     })();
 
-    // Partager la page
     (function () {
       const url = "https://christian200587.github.io/-lite--froid-/";
-      const texte = "Élite Froid, climatisation à Kinshasa : installation, entretien et dépannage. ";
+      const texte = "Élite Froid, frigos, congélateurs et climatisation à Kinshasa : dépannage, entretien et installation. ";
       document.querySelectorAll("[data-partage]").forEach((btn) => {
         btn.addEventListener("click", async () => {
           if (navigator.share) {
